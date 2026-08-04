@@ -1,0 +1,3 @@
+# No-op: the coming-soon branch is a standalone static site with no lint
+# tooling (eslint/prettier/lint-staged were intentionally removed).
+exit 0

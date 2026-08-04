@@ -1,0 +1,376 @@
+{
+  "countdown": {
+    "launchingIn": "Launching In",
+    "live": "We Are Live",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds"
+  },
+  "nav": {
+    "home": "Home",
+    "howItWorks": "How It Works",
+    "becomeDriver": "Become a Driver",
+    "contact": "Contact",
+    "loginSignup": "Login / Sign Up",
+    "bookRide": "Book a Ride",
+    "goToDashboard": "Go to Dashboard",
+    "signOut": "Sign Out",
+    "selectCurrency": "Select Currency",
+    "aboutUs": "About Us"
+  },
+  "hero": {
+    "statusPill": "Global Platform Connecting Verified Drivers",
+    "heading1": "Your Ride.",
+    "heading2": "Your Price.",
+    "subheading": "Post your trip and get offers from verified drivers worldwide.",
+    "restoreTitle": "Continue where you left off",
+    "restoreButton": "Restore"
+  },
+  "widget": {
+    "badge": "Frictionless Request",
+    "subtitle": "Get custom bids from multiple verified drivers worldwide.",
+    "pickupLabel": "Pickup",
+    "pickupPlaceholder": "Airport, hotel, terminal or landmark...",
+    "pickupError": "Enter a starting coordinates or landmark",
+    "dropoffLabel": "Dropoff",
+    "dropoffPlaceholder": "Where are you going?",
+    "dropoffError": "Enter an arrival destination",
+    "popularPickupSpots": "Popular Pickup Spots",
+    "popularDropoffSpots": "Popular Destination Spots",
+    "getOffers": "Get Offers",
+    "noPrepayment": "No prepayment required to receive bids",
+    "swapLocations": "Swap Locations",
+    "tabRide": "Ride",
+    "tabMultiday": "Multiday Tours"
+  },
+  "stats": {
+    "avgRatingValue": "4.9 ★",
+    "avgRatingLabel": "Avg Rating",
+    "ridesValue": "679K+",
+    "ridesLabel": "Happy Customers",
+    "driversValue": "7,000+",
+    "driversLabel": "Verified Drivers"
+  },
+  "vehicles": {
+    "overline": "Fleet Selection",
+    "headline": "Choose Your Ride Class",
+    "description": "Find the perfect vehicle profile tailored completely around your global travel needs.",
+    "guarantee": "No payment required until you confirm a driver.",
+    "findDrivers": "Find Drivers",
+    "MINI_CAR": { "label": "Mini Car", "desc": "Compact & budget-friendly city rides" },
+    "MINI_VAN": { "label": "Mini Van", "desc": "Light van for small group travel" },
+    "SEDAN_CAR": { "label": "Sedan Car", "desc": "Classic comfort for everyday travel" },
+    "HATCHBACK": { "label": "Hatchback", "desc": "Practical everyday city commutes" },
+    "SUV": { "label": "Premium SUV", "desc": "Ultimate road presence & spaciousness" },
+    "FLAT_ROOF_VAN": { "label": "Flat Roof Van", "desc": "Spacious flat-roof van for group tours" },
+    "LONG_HIGH_ROOF_VAN": { "label": "High Roof Van", "desc": "High-capacity group transport" },
+    "BUS": { "label": "Bus", "desc": "Large group & tour transport" },
+    "SUPER_LUXURY": { "label": "Super Luxury", "desc": "Premium luxury 4WD experience" }
+  },
+  "howItWorks": {
+    "overline": "Frictionless Flow",
+    "headline": "How GET RIDES Works",
+    "sub": "Our competitive bidding marketplace secures better upfront prices and robust options in minutes.",
+    "step1": {
+      "title": "Post Your Ride",
+      "desc": "Enter your departure and arrival coordinates in under 10 seconds. Free of charge."
+    },
+    "step2": {
+      "title": "Drivers Send Offers",
+      "desc": "Verified local drivers review coordinates and submit competitive upfront price offers."
+    },
+    "step3": {
+      "title": "Choose the Best Driver",
+      "desc": "Compare driver bids based on prices, vehicle models, and verified community reviews."
+    },
+    "cta": "Post Your First Ride"
+  },
+  "whyChoose": {
+    "overline": "Premium Features",
+    "headline": "Why Choose GET RIDES",
+    "sub": "We have engineered a secure, transparent transportation ecosystem tailored for high-trust travel.",
+    "compareDrivers": {
+      "title": "Compare Driver Prices",
+      "desc": "No algorithm surge or hidden commission fee spikes. Verified drivers submit offers so you always secure the absolute best rate."
+    },
+    "verifiedInsured": {
+      "title": "Verified & Insured",
+      "desc": "All background checks, commercial driver permits, and vehicle safety logs are manually audited by our administrative team."
+    },
+    "globalExpansion": {
+      "title": "Global Expansion Plan",
+      "desc": "GET RIDES is expanding rapidly to major international transit hubs, catering beautifully to tourists and business travelers."
+    },
+    "airportPickups": {
+      "title": "Airport Terminal Pickups",
+      "desc": "Includes dynamic flight delay tracking and custom terminal meet-and-greet services. Never get stranded at arrivals."
+    },
+    "tourRentals": {
+      "title": "Tour & Rental Bookings",
+      "desc": "Charter clean premium vehicles on a customized daily or hourly basis for regional excursions or all-day events."
+    },
+    "secureEscrow": {
+      "title": "Secure Escrow Process",
+      "desc": "Funds are securely processed via Stripe and held in strict escrow. Bids are transparent, and driver gets paid post trip."
+    }
+  },
+  "services": {
+    "overline": "Popular Services",
+    "headline": "Premium Ground Transportation",
+    "sub": "Tailored options satisfying airport departures, corporate events, daily charters, and long range roadtrips.",
+    "airportTransfers": {
+      "title": "Airport Transfers",
+      "desc": "Reliable terminal pickups with absolute flight tracking & wait-time protection.",
+      "detail": "Our airport transfer service tracks your flight in real time so your driver always arrives at the right moment — no waiting, no stress. Every driver is briefed on your terminal, meets you at arrivals with a name board, and assists with luggage. We monitor delays automatically and adjust pickup timing, so you're covered even when schedules change."
+    },
+    "cityRides": {
+      "title": "City Rides & Commutes",
+      "desc": "Quick, competitive inter-district point-to-point travel across major metro regions.",
+      "detail": "Navigate the city on your own terms. Post your pickup and drop-off, receive competing bids from nearby verified drivers within minutes, and choose the best combination of price, vehicle class, and driver rating. No surge pricing, no hidden fees — just transparent upfront bids every time."
+    },
+    "executiveChauffeur": {
+      "title": "Executive Chauffeur",
+      "desc": "Professional uniformed drivers at your disposal for business meetings or VIP events.",
+      "detail": "First impressions matter. Our executive chauffeur service provides professionally uniformed drivers in premium vehicles for corporate travel, client entertainment, and high-profile events. Discretion and punctuality are guaranteed. All chauffeurs pass an enhanced background check and are trained in professional conduct."
+    },
+    "dayTours": {
+      "title": "Bespoke Day Tours",
+      "desc": "Immersive regional sightseeing excursions built entirely around your specific schedule.",
+      "detail": "Explore at your pace. Our day tour service pairs you with a knowledgeable local driver for a fully customised itinerary — from historic landmarks to hidden local gems. No fixed coach routes, no rush. Your driver waits at every stop, adapts to your interests on the fly, and ensures you return safely at the end of the day."
+    },
+    "multiDayRentals": {
+      "title": "Multi-Day Rentals",
+      "desc": "Uncompromising long-term travel freedom with active backup support across the trip.",
+      "detail": "For extended journeys, our multi-day rental service keeps the same trusted driver with you throughout. Ideal for cross-regional road trips, extended business visits, or family holidays. Your driver handles routing, rest stops, and local knowledge — and our 24/7 support team remains on standby for the entire duration of your trip."
+    }
+  },
+  "testimonials": {
+    "overline": "Global Reviews",
+    "headline": "Riders Love GET RIDES",
+    "sub": "See why international tourists and local consultants choose us for their transit needs.",
+    "review1": {
+      "name": "Sarah Jenkins",
+      "location": "London, UK",
+      "role": "International Tourist",
+      "quote": "Absolutely flawless. Got three driver offers within minutes of posting. Saved around 35% compared to the standard terminal taxi rate. Extremely safe experience."
+    },
+    "review2": {
+      "name": "Adebayo Oyelowo",
+      "location": "Colombo, Sri Lanka",
+      "role": "Business Consultant",
+      "quote": "The bidding structure is incredibly empowering. I can compare verified profiles and select the vehicle class I actually want. No surge price surprises."
+    },
+    "review3": {
+      "name": "Marcus Vance",
+      "location": "New York, USA",
+      "role": "Airport Traveler",
+      "quote": "Visited Lagos for the first time and felt perfectly secure. Driver met me at the gate with a custom welcome sign. Outstanding platform built for modern global travel."
+    }
+  },
+  "driverCta": {
+    "overline": "Marketplace Partners",
+    "headline": "Earn More. Drive Smarter.",
+    "sub": "Join our premium transportation platform. Choose active transit requests, set your customized bids, and keep what you earn under secure payment processes.",
+    "badge1": "Weekly Payouts",
+    "badge2": "Set Your Own Bids",
+    "badge3": "Manually Approved Accounts",
+    "cta": "Become a Driver",
+    "stat1": { "title": "Gross Earnings", "value": "4,500 USD +", "sub": "Avg Daily Revenue" },
+    "stat2": { "title": "Workload Freedom", "value": "Flexible", "sub": "You Set Bids & Times" },
+    "stat3": { "title": "Driver Rating", "value": "4.8 ★", "sub": "Platform Standard" },
+    "stat4": { "title": "Onboarding", "value": "24–48h", "sub": "Fast Document Audit" }
+  },
+  "faq": {
+    "overline": "FAQ Accordion",
+    "headline": "Common Questions",
+    "sub": "Get clear context on requesting rides, driver credentials, and secure transaction systems.",
+    "q1": "How does the driver bidding system work?",
+    "a1": "Instead of forcing a generic, fixed surge algorithm, GET RIDES operates as an open marketplace. You post your desired pickup and drop-off coordinates, and nearby verified drivers bid their competitive prices in real time. You compare their reviews, vehicle classes, and prices, and choose your preferred deal.",
+    "q2": "Is my booking payment processed securely?",
+    "a2": "Absolutely. We partner with Stripe using 256-bit SSL encryption. Payment is held in secure escrow upon driver confirmation and only disbursed once the trip has been completed successfully. No card details are ever stored on our servers.",
+    "q3": "How are drivers and vehicles verified on the platform?",
+    "a3": "Every single driver undergoes a rigorous onboarding audit. This includes standard government background checks, official identity verification, valid commercial insurance vetting, and physical vehicle safety inspections. Our administrative team manually approves each account before they are eligible to submit bids.",
+    "q4": "What if I need to cancel my requested ride?",
+    "a4": "We offer free cancellation up to 2 hours before your scheduled pickup window. Cancellations made inside this 2-hour buffer may incur a minimal cancellation fee to compensate the driver for travel time, which will be visible on your booking panel.",
+    "q5": "Can guest users request rides without creating an account?",
+    "a5": "Yes! Guest users can freely input their locations in our homepage widget to generate real-time driver estimates. However, to complete the final booking post and compare active driver offers, you will be prompted to quickly log in or create a free, secure account to protect transaction safety.",
+    "supportTitle": "Need Direct Support?",
+    "supportDesc": "Our support desk is active 24/7 assisting international tourists and local partners with booking details.",
+    "hotlineLabel": "Hotline Desk",
+    "hotlineVal": "+234 800 GET RIDE",
+    "emailLabel": "Support Email",
+    "emailVal": "support@getrides.co",
+    "gatewayLabel": "Help Gateway",
+    "gatewayVal": "help.getrides.co",
+    "travelAlertTitle": "Visiting Sri Lanka?",
+    "travelAlertDesc": "GET RIDES operates as the safest transportation marketplace for tourists wishing to secure background checked private vehicles."
+  },
+  "footer": {
+    "ridersTitle": "For Riders",
+    "riderLink1": "Book a Ride",
+    "riderLink2": "How It Works",
+    "riderLink3": "Fleet Class",
+    "riderLink4": "Support Desk",
+    "riderLink5": "Travel Safety",
+    "driversTitle": "For Drivers",
+    "driverLink1": "Become a Driver",
+    "driverLink2": "Partner Audits",
+    "driverLink3": "Payout Portal",
+    "driverLink4": "Android App",
+    "driverLink5": "iOS App",
+    "companyTitle": "Company",
+    "companyLink1": "About Us",
+    "companyLink2": "Contact Desk",
+    "companyLink3": "Terms & Conditions",
+    "companyLink4": "Cookie Policy",
+    "companyLink5": "Brand Assets",
+    "description": "World-class premium transportation marketplace powered by transparent driver bidding. Redefining convenience for global tourists and corporate travelers.",
+    "whatsapp": "WhatsApp Contact",
+    "legal": "© {{year}} GET RIDES Ltd. All rights reserved. · Global Transport Hub, Sri Lanka.",
+    "sslBadge": "SSL Secured Encryption",
+    "stripeBadge": "Stripe Escrow Payments",
+    "vettedBadge": "Vetted Transport Network",
+    "contactTitle": "Contact Us",
+    "contactWhatsappLabel": "WhatsApp",
+    "contactWhatsappVal": "+94 713449559",
+    "contactEmailLabel": "Email",
+    "contactEmailVal": "support@getrides.co",
+    "contactWebsiteLabel": "Website",
+    "contactWebsiteVal": "www.getrides.co",
+    "contactHoursLabel": "Support Hours",
+    "contactHoursVal": "24/7 - We're here to help!"
+  },
+  "mobileCta": "Where to? — Get Offers",
+  "aboutPage": {
+    "heroBadge": "About Us",
+    "heroHeading": "Welcome to GetRides.co",
+    "heroSubtitle": "A modern ride marketplace designed to connect travelers with trusted drivers at competitive prices — powered by competition, not fixed rates.",
+    "missionTitle": "Our Mission",
+    "missionP1": "Instead of fixed taxi prices, our platform allows multiple verified drivers to send offers for your trip — giving you the freedom to compare prices, ratings, vehicle types, and choose the best option for your journey.",
+    "missionP2": "We currently operate in Sri Lanka, with a vision to expand globally and build one of the world's leading transportation marketplaces.",
+    "missionCardTitle": "Our Mission Is To",
+    "missionItem1Who": "Travelers",
+    "missionItem1Get": "Better prices and more choices.",
+    "missionItem2Who": "Drivers",
+    "missionItem2Get": "Direct access to global clients.",
+    "missionItem3Who": "Both sides",
+    "missionItem3Get": "A trusted and secure experience.",
+    "servicesTitle": "Whether You Need",
+    "servicesSubtitle": "GetRides.co makes travel easier, smarter, and more affordable.",
+    "services": [
+      "Airport transfers",
+      "City rides",
+      "Private chauffeurs",
+      "Tour transportation",
+      "Multi-day rentals"
+    ],
+    "whyTitle": "Why Choose GetRides.co?",
+    "whySubtitle": "Everything you need for a smooth, transparent booking experience.",
+    "whyItems": [
+      "Compare & Save: Get offers from multiple drivers instantly.",
+      "Verified Drivers: Travel with trusted and vetted professionals.",
+      "Transparent Pricing: No hidden fees, know what you pay upfront.",
+      "Easy Online Booking: Seamlessly book your ride in just a few clicks.",
+      "Global Reach: Local and international transportation services.",
+      "24/7 Support: Friendly customer support whenever you need it."
+    ],
+    "visionTitle": "Our Vision",
+    "visionP1": "To become a globally trusted transportation marketplace where every traveler can find the right ride at the right price. GetRides.co is more than just a booking platform — it is a growing global network connecting travelers and professional drivers around the world.",
+    "visionP2": "We warmly welcome drivers and transport partners to join our journey as we expand across countries and create new opportunities in the travel industry.",
+    "bookRide": "Book a Ride",
+    "becomeDriver": "Become a Driver"
+  },
+  "termsPage": {
+    "badge": "Legal",
+    "title": "Terms & Conditions",
+    "lastUpdated": "Last Updated: June 2026",
+    "intro": "Welcome to GetRides.co. By accessing or using our platform, you agree to comply with and be bound by the following Terms & Conditions. Please read them carefully.",
+    "tocTitle": "Table of Contents",
+    "s1title": "1. Introduction",
+    "s1content": "GetRides.co operates as an online platform that connects clients with independent drivers for transportation services. By registering, browsing, or using the platform, you legally agree to these terms.",
+    "s2title": "2. Platform Role",
+    "s2content": "GetRides.co acts solely as a marketplace and intermediary between clients and drivers.",
+    "s2bullets": [
+      "We do not own vehicles.",
+      "We do not provide transportation services directly.",
+      "Drivers operate as independent service providers, not employees."
+    ],
+    "s3title": "3. User Accounts",
+    "s31title": "3.1 Clients & Drivers",
+    "s31content": "Users must provide accurate, current, and complete information during the registration process.",
+    "s32title": "3.2 Responsibility",
+    "s32content": "Users are entirely responsible for maintaining the confidentiality of their account details and passwords. Any activity under your account is your responsibility.",
+    "s4title": "4. Booking Process",
+    "s4content": "To ensure a smooth marketplace experience, the booking workflow operates as follows:",
+    "s4steps": [
+      { "label": "Post", "desc": "Clients post their specific ride requests." },
+      { "label": "Offer", "desc": "Verified drivers submit competitive price offers." },
+      { "label": "Select", "desc": "Client reviews, selects, and confirms the best offer." },
+      { "label": "Pay", "desc": "Client completes the secure payment through the platform." },
+      { "label": "Connect", "desc": "Contact details are released once payment is successful." }
+    ],
+    "s5title": "5. Payments",
+    "s5bullets": [
+      "All bookings require advance payment through the platform to guarantee the ride.",
+      "Payments are securely processed via verified third-party payment gateways.",
+      "GetRides.co may charge a service or commission fee for utilizing the platform."
+    ],
+    "s6title": "6. Driver Payouts",
+    "s6bullets": [
+      "Driver earnings are subject to the agreed platform commission.",
+      "Billing Cycle: Calculated every day.",
+      "Payout Schedule: Earnings are released on the same day."
+    ],
+    "s7title": "7. Cancellations & Refunds",
+    "s71title": "7.1 Client Cancellation",
+    "s71tableHeaders": ["Cancellation Window", "Policy / Fees"],
+    "s71tableRows": [
+      ["Up to 96 hours before ride start time", "Free Cancellation (Full Refund)"],
+      ["Within 96 hours of ride start time", "Subject to partial or full cancellation charges"]
+    ],
+    "s72title": "7.2 Driver Cancellation",
+    "s72content": "Drivers must honor all confirmed bookings.",
+    "s72bullets": [
+      "Repeated or unexcused cancellations by a driver may result in permanent account suspension."
+    ],
+    "s8title": "8. Contact Information Sharing",
+    "s8content": "To protect both parties, maintain marketplace integrity, and prevent off-platform spam, client and driver contact details are strictly hidden until a payment is successfully completed.",
+    "s9title": "9. User Conduct",
+    "s9content": "Users explicitly agree not to engage in the following restricted activities:",
+    "s9bullets": [
+      "Bypassing the platform to finalize bookings privately.",
+      "Sharing misleading, abusive, or false information.",
+      "Engaging in fraudulent behavior or illegal activity."
+    ],
+    "s9warning": "Any violation of user conduct guidelines will result in immediate account suspension or permanent termination.",
+    "s10title": "10. Driver Responsibilities",
+    "s10content": "Drivers onboarded to the platform must strictly adhere to the following standards:",
+    "s10bullets": [
+      "Hold a valid driver's license and all legally required commercial permits.",
+      "Ensure absolute vehicle safety, mechanical soundness, and cleanliness.",
+      "Provide transportation services professionally, courteously, and on time."
+    ],
+    "s10note": "GetRides.co reserves the right to audit and verify driver documentation at any time.",
+    "s11title": "11. Ratings & Reviews",
+    "s11bullets": [
+      "Clients have the opportunity to rate and review drivers after a trip is completed.",
+      "Drivers must maintain high quality and behavioral standards to remain active on the platform."
+    ],
+    "s12title": "12. Limitation of Liability",
+    "s12content": "GetRides.co provides the platform on an \"as-is\" basis. We are not responsible or legally liable for:",
+    "s12bullets": [
+      "Driver conduct, behavior, or service quality.",
+      "Delays, accidents, missed flights, or service interruptions.",
+      "Any indirect, incidental, or consequential damages resulting from a ride."
+    ],
+    "s13title": "13. Service Availability",
+    "s13content": "While we strive to provide uninterrupted service 24/7, we do not guarantee continuous, error-free availability of the application or website due to maintenance or technical updates.",
+    "s14title": "14. Termination",
+    "s14content": "We reserve the sole right to suspend, restrict, or completely terminate user or driver accounts that violate these terms or disrupt the marketplace ecosystem.",
+    "s15title": "15. Changes to Terms",
+    "s15content": "GetRides.co may update these Terms & Conditions at any time. Continued use of our website or apps after updates are published constitutes your explicit acceptance of the revised terms.",
+    "s16title": "16. Governing Law",
+    "s16content": "These Terms shall be governed by, checked, and interpreted in accordance with the applicable laws of the operating jurisdiction."
+  }
+}

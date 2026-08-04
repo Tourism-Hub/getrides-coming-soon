@@ -1,0 +1,210 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+
+  /* ── Brand Tokens ─────────────────────────────────────────────────── */
+  --brand-blue:        #0B3C5D;   /* Primary dark blue — headers, sidebars, nav */
+  --brand-blue-hover:  #08304b;   /* Darker blue — hover on dark surfaces       */
+  --brand-green:       #22C55E;   /* Primary action green — CTAs, success, active */
+  --brand-green-hover: #16A34A;   /* Green-600 — hover on green elements         */
+  --brand-green-light: #F0FDF4;   /* Green-50 — soft tinted green surfaces       */
+  --brand-green-muted: #4ADE80;   /* Green-400 — accent text on dark backgrounds */
+
+  /* ── Semantic Surfaces ─────────────────────────────────────────────── */
+  --background:        #ffffff;
+  --surface:           #F8FAFC;   /* App shell background (slightly off-white)   */
+  --surface-hover:     #F1F5F9;   /* Hovered rows, list items                    */
+  --foreground:        #0F172A;   /* Primary text (near-black for readability)   */
+
+  /* ── Card & Popover ───────────────────────────────────────────────── */
+  --card:              #ffffff;
+  --card-foreground:   #0F172A;
+  --popover:           #ffffff;
+  --popover-foreground:#0F172A;
+
+  /* ── Primary / Secondary (mapped to brand) ──────────────────────── */
+  --primary:            #22C55E;
+  --primary-foreground: #ffffff;
+  --secondary:          #0B3C5D;
+  --secondary-foreground:#ffffff;
+
+  /* ── Muted & Accent ──────────────────────────────────────────────── */
+  --muted:              #F1F5F9;
+  --muted-foreground:   #64748B;
+  --accent:             #F0FDF4;
+  --accent-foreground:  #0B3C5D;
+
+  /* ── Feedback ────────────────────────────────────────────────────── */
+  --destructive:        #DC2626;
+  --destructive-foreground: #ffffff;
+  --warning:            #D97706;
+  --warning-foreground: #ffffff;
+
+  /* ── Borders & Inputs ────────────────────────────────────────────── */
+  --border:             rgba(15, 23, 42, 0.08);
+  --border-strong:      rgba(15, 23, 42, 0.16);
+  --input:              transparent;
+  --input-background:   #F8FAFC;
+  --switch-background:  #CBD5E1;
+  --ring:               #22C55E;
+  --ring-offset:        #ffffff;
+
+  /* ── Typography weights ──────────────────────────────────────────── */
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+
+  /* ── Border Radius ───────────────────────────────────────────────── */
+  --radius: 0.625rem;
+
+  /* ── Charts ──────────────────────────────────────────────────────── */
+  /* Green primary, blue secondary, amber warning, red danger, slate neutral */
+  --chart-1: #2462dd;   /* brand blue — positive metrics */
+  --chart-2: #0B3C5D;   /* brand blue  — primary data     */
+  --chart-3: #F59E0B;   /* amber       — secondary data   */
+  --chart-4: #3B82F6;   /* blue-500    — tertiary data    */
+  --chart-5: #DC2626;   /* red         — negative data    */
+
+  /* ── Sidebar (dark brand shell) ─────────────────────────────────── */
+  --sidebar:                     #0B3C5D;
+  --sidebar-foreground:          rgba(255,255,255,0.90);
+  --sidebar-primary:             #2462dd;
+  --sidebar-primary-foreground:  #ffffff;
+  --sidebar-accent:              rgba(255,255,255,0.08);
+  --sidebar-accent-foreground:   rgba(255,255,255,0.90);
+  --sidebar-border:              rgba(255,255,255,0.08);
+  --sidebar-ring:                #2462dd;
+}
+
+/* Dark mode — kept minimal since platform is light-mode first */
+.dark {
+  --background:        #0F172A;
+  --foreground:        #F8FAFC;
+  --card:              #1E293B;
+  --card-foreground:   #F8FAFC;
+  --popover:           #1E293B;
+  --popover-foreground:#F8FAFC;
+  --primary:           #22C55E;
+  --primary-foreground:#ffffff;
+  --secondary:         #1E293B;
+  --secondary-foreground:#F8FAFC;
+  --muted:             #1E293B;
+  --muted-foreground:  #94A3B8;
+  --accent:            #1E293B;
+  --accent-foreground: #F8FAFC;
+  --destructive:       #EF4444;
+  --destructive-foreground: #ffffff;
+  --border:            rgba(255,255,255,0.10);
+  --input:             rgba(255,255,255,0.10);
+  --ring:              #22C55E;
+  --chart-1: #2462dd;
+  --chart-2: #60A5FA;
+  --chart-3: #FBBF24;
+  --chart-4: #A78BFA;
+  --chart-5: #F87171;
+  --sidebar:                    #071E2E;
+  --sidebar-foreground:         rgba(255,255,255,0.85);
+  --sidebar-primary:            #2462dd;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent:             rgba(255,255,255,0.06);
+  --sidebar-accent-foreground:  rgba(255,255,255,0.85);
+  --sidebar-border:             rgba(255,255,255,0.06);
+  --sidebar-ring:               #2462dd;
+}
+
+@theme inline {
+  --color-background:          var(--background);
+  --color-foreground:          var(--foreground);
+  --color-card:                var(--card);
+  --color-card-foreground:     var(--card-foreground);
+  --color-popover:             var(--popover);
+  --color-popover-foreground:  var(--popover-foreground);
+  --color-primary:             var(--primary);
+  --color-primary-foreground:  var(--primary-foreground);
+  --color-secondary:           var(--secondary);
+  --color-secondary-foreground:var(--secondary-foreground);
+  --color-muted:               var(--muted);
+  --color-muted-foreground:    var(--muted-foreground);
+  --color-accent:              var(--accent);
+  --color-accent-foreground:   var(--accent-foreground);
+  --color-destructive:         var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border:              var(--border);
+  --color-input:               var(--input);
+  --color-input-background:    var(--input-background);
+  --color-switch-background:   var(--switch-background);
+  --color-ring:                var(--ring);
+  --color-chart-1:             var(--chart-1);
+  --color-chart-2:             var(--chart-2);
+  --color-chart-3:             var(--chart-3);
+  --color-chart-4:             var(--chart-4);
+  --color-chart-5:             var(--chart-5);
+  --radius-sm:  calc(var(--radius) - 4px);
+  --radius-md:  calc(var(--radius) - 2px);
+  --radius-lg:  var(--radius);
+  --radius-xl:  calc(var(--radius) + 4px);
+  --color-sidebar:                     var(--sidebar);
+  --color-sidebar-foreground:          var(--sidebar-foreground);
+  --color-sidebar-primary:             var(--sidebar-primary);
+  --color-sidebar-primary-foreground:  var(--sidebar-primary-foreground);
+  --color-sidebar-accent:              var(--sidebar-accent);
+  --color-sidebar-accent-foreground:   var(--sidebar-accent-foreground);
+  --color-sidebar-border:              var(--sidebar-border);
+  --color-sidebar-ring:                var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+}
