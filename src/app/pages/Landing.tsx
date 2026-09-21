@@ -42,10 +42,10 @@ function scrollToContact() {
   document.getElementById('faq')?.scrollIntoView({ behavior: 'smooth' });
 }
 
-// Launch target — 7 September 2026, 10:00 AM (viewer's local time).
+// Launch target — 1 October 2026, 10:00 AM (viewer's local time).
 // Parsed without a timezone suffix, so it resolves to 10 AM wall-clock for
 // each visitor. Append e.g. '+05:30' to pin it to a fixed timezone instead.
-const LAUNCH_DATE = new Date('2026-09-07T10:00:00');
+const LAUNCH_DATE = new Date('2026-10-01T10:00:00');
 
 const FLEET_TYPES: VehicleType[] = [
   'MINI_CAR',
